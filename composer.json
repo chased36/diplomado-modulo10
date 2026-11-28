@@ -1,0 +1,17 @@
+{
+    "name": "root/html",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Root\\Html\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Seb"
+        }
+    ],
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
